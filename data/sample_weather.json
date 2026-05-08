@@ -1,0 +1,39 @@
+{
+    "cities": {
+
+        "pune": {
+            "temp": 34,
+            "humidity": 58,
+            "weather": "clear sky",
+            "wind_speed": 5
+        },
+
+        "belagavi": {
+            "temp": 29,
+            "humidity": 83,
+            "weather": "light rain",
+            "wind_speed": 12
+        },
+
+        "mumbai": {
+            "temp": 31,
+            "humidity": 87,
+            "weather": "moderate rain",
+            "wind_speed": 16
+        },
+
+        "delhi": {
+            "temp": 41,
+            "humidity": 35,
+            "weather": "hot weather",
+            "wind_speed": 8
+        },
+
+        "bangalore": {
+            "temp": 27,
+            "humidity": 65,
+            "weather": "cloudy",
+            "wind_speed": 7
+        }
+    }
+}
